@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recommendations</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0d0d0d;
+      font-family: 'Orbitron', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #ffffff;
+    }
+
+    .result-box {
+      background-color: #1a1a1a;
+      border: 2px solid #00aaff;
+      border-radius: 12px;
+      padding: 40px;
+      width: 600px;
+      box-shadow: 0 0 20px rgba(0, 170, 255, 0.3);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .result-box:hover {
+      box-shadow: 0 0 35px rgba(0, 170, 255, 0.6);
+    }
+
+    h2 {
+      text-align: center;
+      color: #00aaff;
+      font-size: 26px;
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 25px;
+    }
+
+    th, td {
+      border: 1px solid #00aaff;
+      padding: 12px;
+      text-align: center;
+      font-size: 15px;
+    }
+
+    th {
+      background-color: #00aaff;
+      color: #000000;
+    }
+
+    td {
+      background-color: #121212;
+      color: #ffffff;
+    }
+
+    .back-button {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      text-align: center;
+      background-color: #00aaff;
+      color: #000000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #0090cc;
+    }
+  </style>
+</head>
+<body>
+  <div class="result-box">
+    <h2>Your Predicted Colleges</h2>
+    <table>
+      <tr><th>College</th><th>Fee (Rupees)</th></tr>
+      {% for r in results %}
+        <tr>
+          <td>{{ r['College'] }}</td>
+          <td>{{ r['Fee (Rupees)'] }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+    <a href="/" class="back-button">Back to Form</a>
+  </div>
+</body>
+</html>
+

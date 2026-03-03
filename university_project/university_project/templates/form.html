@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Recommendation</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d;
+      font-family: 'Orbitron', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #ffffff;
+    }
+
+    .form-container {
+      background-color: #1a1a1a;
+      border: 2px solid #00aaff;
+      border-radius: 12px;
+      padding: 40px;
+      width: 400px;
+      box-shadow: 0 0 20px rgba(0, 170, 255, 0.4);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .form-container:hover {
+      box-shadow: 0 0 30px rgba(0, 170, 255, 0.7);
+    }
+
+    h2 {
+      text-align: center;
+      color: #00aaff;
+      font-size: 28px;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-size: 14px;
+      color: #cccccc;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      background-color: #0d0d0d;
+      border: 2px solid #00aaff;
+      color: #ffffff;
+      border-radius: 5px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #00aaff;
+      color: #000000;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0090cc;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>ENTER DETAILS</h2>
+    <form method="post">
+      <label for="GPA">GPA</label>
+      <input type="text" name="GPA" id="GPA">
+
+      <label for="essayrating">Essay Rating</label>
+      <input type="text" name="essayrating" id="essayrating">
+
+      <label for="lor">LOR</label>
+      <input type="text" name="lor" id="lor">
+
+      <input type="submit" value="SUBMIT">
+    </form>
+  </div>
+</body>
+</html>
